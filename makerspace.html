@@ -1,97 +1,103 @@
 <!DOCTYPE html>
 <html lang="da">
 <head>
+
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Makerspace – Makerspace Inspiration</title>
+  <meta name="theme-color" content="#0f172a" />
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml" />
   <link rel="stylesheet" href="css/styles.css" />
+
+  <title>Makerspace – Makerspace Inspiration</title>
 </head>
 <body>
-  <header class="site-header">
-    <div class="container nav">
-      <a class="logo" href="index.html">Makerspace Inspiration</a>
-      <nav>
-        <a href="projekter.html">Projekter</a>
-        <a href="makerspace.html" class="active">Makerspace</a>
-        <a href="didaktik.html">Didaktik</a>
-      </nav>
+<header class="site-header">
+  <div class="container nav-shell">
+    <a class="brand" href="index.html">
+      <img src="assets/logo.svg" alt="Makerspace Inspiration logo" class="brand-mark" />
+      <span>
+        <strong>Makerspace Inspiration</strong>
+        <small>GitHub Pages edition</small>
+      </span>
+    </a>
+    <nav class="top-nav">
+      <a href="index.html">Forside</a>
+      <a href="projekter.html">Bibliotek</a>
+      <a href="makerspace.html">Makerspace</a>
+      <a href="didaktik.html">Didaktik</a>
+      <a href="kilder.html">Kilder</a>
+    </nav>
+  </div>
+</header>
+<main class="container prose-page page-shell">
+  <section class="page-header compact">
+    <div>
+      <span class="eyebrow">Makerspace</span>
+      <h1>En realistisk guide til opbygning af makerspace</h1>
+      <p class="lead narrow">Byg først kultur og rutiner, derefter kapacitet. Et makerspace kan starte med få materialer og tydelige processer.</p>
     </div>
-  </header>
+  </section>
 
-  <main class="container section prose-page">
-    <h1>Opbyg et makerspace – hurtigt og realistisk</h1>
-    <p>Denne side er tænkt som en kort startguide til skoler, biblioteker eller undervisningsmiljøer, der vil i gang uden at vente på det perfekte lokale eller det perfekte budget.</p>
+  <section class="card premium">
+    <h2>Start med kultur – ikke med maskiner</h2>
+    <p>Det vigtigste er ikke at eje alting fra dag ét. Start med enkle prompts, elevansvar, materialebakker, dokumentation og en fast rytme for test, deling og iteration.</p>
+  </section>
 
-    <section class="panel section-block">
-      <h2>1. Start med kultur – ikke med maskiner</h2>
-      <p>Et godt makerspace handler først og fremmest om nysgerrighed, elevagency, eksperimenter og mulighed for at dele arbejde med andre. Et makerspace kan begynde som et bord, et hjørne eller en rullevogn – så længe der er tid, materialer og en tydelig invitation til at undersøge og skabe.</p>
-    </section>
-
-    <section class="cards two">
-      <article class="card">
-        <h3>Low-budget startpakke</h3>
-        <ul>
-          <li>Pap, tape, limpistoler, saks, hobbyknive</li>
-          <li>LED, kobbertape, batterier</li>
-          <li>Genbrugsmaterialer og sorteringskasser</li>
-          <li>Simple værktøjer og tydelige sikkerhedsrutiner</li>
-        </ul>
-      </article>
-      <article class="card">
-        <h3>Næste trin</h3>
-        <ul>
-          <li>Makey Makey eller micro:bit</li>
-          <li>Symaskine og tekstilmaterialer</li>
-          <li>3D-printer og/eller laserskærer</li>
-          <li>Designsoftware og elevportfolios</li>
-        </ul>
-      </article>
-    </section>
-
-    <section class="section-block">
-      <h2>2. Tænk i zoner</h2>
-      <div class="cards two">
-        <article class="card">
-          <h3>Byg & konstruér</h3>
-          <p>Pap, træ, prototyper, mekanismer, værktøj, samlinger.</p>
-        </article>
-        <article class="card">
-          <h3>Kod & forbind</h3>
-          <p>Computere, micro:bit, Scratch, Makey Makey, enkle kredsløb.</p>
-        </article>
-        <article class="card">
-          <h3>Skab & fortæl</h3>
-          <p>Tekstil, collage, prototyping, lyd, formidling og visuelle produkter.</p>
-        </article>
-        <article class="card">
-          <h3>Test & del</h3>
-          <p>Et område til feedback, dokumentation, udstilling og samtaler om proces.</p>
-        </article>
-      </div>
-    </section>
-
-    <section class="section-block">
-      <h2>3. Indfør enkle rutiner</h2>
+  <section class="two-col-grid">
+    <article class="card premium">
+      <h3>Fase 1: Low-budget opstart</h3>
       <ul class="checklist">
-        <li>Alt har en fast plads og tydelige labels</li>
-        <li>Start småt med få materialetyper</li>
-        <li>Lad elever dokumentere med foto og korte refleksioner</li>
-        <li>Brug korte prompts fremfor lange instrukser</li>
-        <li>Afslut med deling: Hvad virkede? Hvad vil vi ændre?</li>
+        <li>Pap, tape, limpistoler, snor, træpinde og genbrugsmaterialer</li>
+        <li>LED, kobbertape, batterier og simple kredsløb</li>
+        <li>Skabeloner til dokumentation og små elevportfolios</li>
+        <li>Tydelige regler for oprydning, labels og sikkerhed</li>
       </ul>
-    </section>
+    </article>
+    <article class="card premium">
+      <h3>Fase 2: Udvid med teknologier</h3>
+      <ul class="checklist">
+        <li>Makey Makey, micro:bit eller Arduino</li>
+        <li>Symaskine og materialer til wearables og tekstil</li>
+        <li>3D-printer, laserskærer eller CNC når der er didaktisk behov</li>
+        <li>Et fast område til feedback, visning og fælles læring</li>
+      </ul>
+    </article>
+  </section>
 
-    <section class="panel section-block">
-      <h2>4. Tænk progression</h2>
-      <p>Begynd med low-tech projekter, hvor eleverne hurtigt kan handle og skabe mening. Byg derefter gradvist ovenpå med kredsløb, kodning og digital fabrikation. Den bedste progression er ofte: <strong>materialeforståelse → simple systemer → mere præcise værktøjer → design for andre</strong>.</p>
-    </section>
-  </main>
-
-  <footer class="site-footer">
-    <div class="container footer-row">
-      <p>Makerspace Inspiration – MVP</p>
-      <p>Start simpelt. Udvid bagefter.</p>
+  <section class="card premium">
+    <h2>Tænk i zoner</h2>
+    <div class="cards-inline">
+      <div><strong>Byg & konstruér</strong><span>Pap, prototyper, mekanismer, træ, værktøj</span></div>
+      <div><strong>Kod & forbind</strong><span>Scratch, micro:bit, sensorer, simple kredsløb</span></div>
+      <div><strong>Skab & fortæl</strong><span>Tekstil, collage, lyd, historie, formidling</span></div>
+      <div><strong>Test & del</strong><span>Design reviews, udstilling, dokumentation, portfolio</span></div>
     </div>
-  </footer>
+  </section>
+
+  <section class="card premium">
+    <h2>Tre rutiner, der gør en stor forskel</h2>
+    <ol>
+      <li><strong>Prompt fremfor opskrift:</strong> Giv åbne opgaver med plads til flere løsninger.</li>
+      <li><strong>Synlig proces:</strong> Lad elever samle skitser, fotos og korte refleksioner.</li>
+      <li><strong>Deling som fast afslutning:</strong> Hvad virkede? Hvad vil vi ændre næste gang?</li>
+    </ol>
+  </section>
+</main>
+<footer class="site-footer">
+  <div class="container footer-grid">
+    <div>
+      <strong>Makerspace Inspiration</strong>
+      <p>Professionel MVP til GitHub Pages, bygget som statisk site med filtrerbart bibliotek.</p>
+    </div>
+    <div>
+      <strong>Repo-klar struktur</strong>
+      <p>Inkluderer favicon, README, NOTICE, 404-side og .nojekyll.</p>
+    </div>
+    <div>
+      <strong>Kreditering</strong>
+      <p>Indholdet er parafraseret og struktureret ud fra <em>Meaningful Making</em>-serien.</p>
+    </div>
+  </div>
+</footer>
 </body>
 </html>

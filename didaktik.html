@@ -1,72 +1,91 @@
 <!DOCTYPE html>
 <html lang="da">
 <head>
+
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Didaktik – Makerspace Inspiration</title>
+  <meta name="theme-color" content="#0f172a" />
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml" />
   <link rel="stylesheet" href="css/styles.css" />
+
+  <title>Didaktik – Makerspace Inspiration</title>
 </head>
 <body>
-  <header class="site-header">
-    <div class="container nav">
-      <a class="logo" href="index.html">Makerspace Inspiration</a>
-      <nav>
-        <a href="projekter.html">Projekter</a>
-        <a href="makerspace.html">Makerspace</a>
-        <a href="didaktik.html" class="active">Didaktik</a>
-      </nav>
+<header class="site-header">
+  <div class="container nav-shell">
+    <a class="brand" href="index.html">
+      <img src="assets/logo.svg" alt="Makerspace Inspiration logo" class="brand-mark" />
+      <span>
+        <strong>Makerspace Inspiration</strong>
+        <small>GitHub Pages edition</small>
+      </span>
+    </a>
+    <nav class="top-nav">
+      <a href="index.html">Forside</a>
+      <a href="projekter.html">Bibliotek</a>
+      <a href="makerspace.html">Makerspace</a>
+      <a href="didaktik.html">Didaktik</a>
+      <a href="kilder.html">Kilder</a>
+    </nav>
+  </div>
+</header>
+<main class="container prose-page page-shell">
+  <section class="page-header compact">
+    <div>
+      <span class="eyebrow">Didaktik</span>
+      <h1>Makerdidaktik i kort og brugbar form</h1>
+      <p class="lead narrow">Denne side samler de mest anvendelige didaktiske principper til lærere, der vil arbejde mere bevidst med making.</p>
     </div>
-  </header>
+  </section>
 
-  <main class="container section prose-page">
-    <h1>Makerdidaktik i kort form</h1>
-    <p>Denne MVP samler nogle af de vigtigste didaktiske greb, hvis making skal være mere end “sjove aktiviteter”.</p>
-
-    <section class="section-block">
+  <section class="two-col-grid">
+    <article class="card premium">
       <h2>Konstruktionisme</h2>
-      <p>Elever lærer dybt, når de bygger noget meningsfuldt, som kan deles, testes og forbedres. Fokus er derfor ikke kun på at lave noget, men på at skabe mening gennem arbejdet med materialer, ideer og refleksion.</p>
-    </section>
+      <p>Elever lærer dybt, når de bygger noget meningsfuldt, som kan deles, testes og videreudvikles. Det er ikke kun produktet, men også de mentale modeller og refleksioner undervejs, der tæller.</p>
+    </article>
+    <article class="card premium">
+      <h2>Elevagency</h2>
+      <p>Brug åbne prompts, tydelige rammer og valg i materialer, form og mål. Det øger ejerskab, robusthed og kvalitet i arbejdet.</p>
+    </article>
+  </section>
 
-    <section class="cards two">
-      <article class="card">
-        <h3>Brug prompts frem for opskrifter</h3>
-        <p>Eksempel: “Byg noget, der kan bevæge sig”, “Design et objekt, der hjælper en bruger”, eller “Vis en historisk pointe gennem et artefakt”. Det åbner for flere løsninger og mere elevansvar.</p>
-      </article>
-      <article class="card">
-        <h3>Gør proces synlig</h3>
-        <p>Lad eleverne tage billeder, optage korte videoer, gemme skitser og skrive mini-refleksioner om valg, fejl og nye ideer.</p>
-      </article>
-      <article class="card">
-        <h3>Feedback undervejs</h3>
-        <p>Lav korte designreviews: Hvad prøver du at opnå? Hvad virker allerede? Hvad vil du teste som næste skridt?</p>
-      </article>
-      <article class="card">
-        <h3>Vurdering som dialog</h3>
-        <p>Kombinér lærerfeedback, peer feedback og elevens egen vurdering. Brug evt. portfolio frem for kun slutprodukt.</p>
-      </article>
-    </section>
-
-    <section class="panel section-block">
-      <h2>En enkel vurderingsramme</h2>
-      <ol>
-        <li><strong>Idé og formål:</strong> Hvad forsøger eleven at skabe eller undersøge?</li>
-        <li><strong>Proces:</strong> Hvordan er der eksperimenteret, testet og ændret undervejs?</li>
-        <li><strong>Artefakt:</strong> Hvad viser produktet, og hvordan fungerer det?</li>
-        <li><strong>Refleksion:</strong> Hvad lærte eleven, og hvad ville være næste iteration?</li>
-      </ol>
-    </section>
-
-    <section class="section-block">
-      <h2>Husk inklusion og adgang</h2>
-      <p>Making fungerer bedst, når materialer, deltagelsesformer og projekter er brede nok til, at forskellige elever kan finde en vej ind. Varier mellem low-tech, tekstil, kodning, konstruktion, kultur og storytelling.</p>
-    </section>
-  </main>
-
-  <footer class="site-footer">
-    <div class="container footer-row">
-      <p>Makerspace Inspiration – MVP</p>
-      <p>Byg med mening. Del med andre. Iterér.</p>
+  <section class="card premium">
+    <h2>Didaktiske greb, der virker i praksis</h2>
+    <div class="cards-inline dense">
+      <div><strong>Prompts</strong><span>“Byg noget, der …”, “Design et artefakt, der …”</span></div>
+      <div><strong>Design reviews</strong><span>Korte samtaler om formål, status og næste skridt</span></div>
+      <div><strong>Peer feedback</strong><span>Med fokus på forbedring frem for vurdering alene</span></div>
+      <div><strong>Dokumentation</strong><span>Fotos, video, skitser, logbog og korte refleksioner</span></div>
+      <div><strong>Portfolio</strong><span>Viser progression, iteration og faglig begrundelse</span></div>
+      <div><strong>Differentiering</strong><span>Flere veje ind: low-tech, tekstil, kodning, konstruktion, kunst</span></div>
     </div>
-  </footer>
+  </section>
+
+  <section class="card premium">
+    <h2>En enkel vurderingsramme</h2>
+    <ol>
+      <li><strong>Intention:</strong> Hvad prøver eleven at skabe, undersøge eller løse?</li>
+      <li><strong>Proces:</strong> Hvordan er der eksperimenteret, testet og ændret?</li>
+      <li><strong>Artefakt:</strong> Hvad viser produktet, og hvordan fungerer det?</li>
+      <li><strong>Refleksion:</strong> Hvad er lært, og hvad vil næste iteration være?</li>
+    </ol>
+  </section>
+</main>
+<footer class="site-footer">
+  <div class="container footer-grid">
+    <div>
+      <strong>Makerspace Inspiration</strong>
+      <p>Professionel MVP til GitHub Pages, bygget som statisk site med filtrerbart bibliotek.</p>
+    </div>
+    <div>
+      <strong>Repo-klar struktur</strong>
+      <p>Inkluderer favicon, README, NOTICE, 404-side og .nojekyll.</p>
+    </div>
+    <div>
+      <strong>Kreditering</strong>
+      <p>Indholdet er parafraseret og struktureret ud fra <em>Meaningful Making</em>-serien.</p>
+    </div>
+  </div>
+</footer>
 </body>
 </html>

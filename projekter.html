@@ -1,126 +1,82 @@
 <!DOCTYPE html>
 <html lang="da">
 <head>
+
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Projekter – Makerspace Inspiration</title>
+  <meta name="theme-color" content="#0f172a" />
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml" />
   <link rel="stylesheet" href="css/styles.css" />
+
+  <title>Bibliotek – Makerspace Inspiration</title>
+  <meta name="description" content="Filtrerbart bibliotek med cases, projekter, snapshots og artikler fra Meaningful Making 1–3." />
 </head>
 <body>
-  <header class="site-header">
-    <div class="container nav">
-      <a class="logo" href="index.html">Makerspace Inspiration</a>
-      <nav>
-        <a href="projekter.html" class="active">Projekter</a>
-        <a href="makerspace.html">Makerspace</a>
-        <a href="didaktik.html">Didaktik</a>
-      </nav>
+<header class="site-header">
+  <div class="container nav-shell">
+    <a class="brand" href="index.html">
+      <img src="assets/logo.svg" alt="Makerspace Inspiration logo" class="brand-mark" />
+      <span>
+        <strong>Makerspace Inspiration</strong>
+        <small>GitHub Pages edition</small>
+      </span>
+    </a>
+    <nav class="top-nav">
+      <a href="index.html">Forside</a>
+      <a href="projekter.html">Bibliotek</a>
+      <a href="makerspace.html">Makerspace</a>
+      <a href="didaktik.html">Didaktik</a>
+      <a href="kilder.html">Kilder</a>
+    </nav>
+  </div>
+</header>
+<main class="container page-shell">
+  <section class="page-header">
+    <div>
+      <span class="eyebrow">Bibliotek</span>
+      <h1>Casebibliotek på tværs af alle tre bind</h1>
+      <p class="lead narrow">Brug filtrene til at finde projekter, snapshots, artikler og cases efter bind, sektion, type, tema og teknologier.</p>
     </div>
-  </header>
-
-  <main class="container section">
-    <div class="section-heading">
-      <h1>Projektbibliotek</h1>
-      <p>Vælg filtre for at finde hurtig inspiration til undervisning og makerspace-aktiviteter.</p>
+    <div class="summary-box">
+      <strong>403</strong>
+      <span>poster i denne version</span>
     </div>
+  </section>
 
-    <section class="filters-panel">
-      <div class="filters-grid">
-        <label>
-          <span>Klassetrin</span>
-          <select id="filter-grade">
-            <option value="">Alle</option>
-            <option>Indskoling</option>
-            <option>Mellemtrin</option>
-            <option>Udskoling</option>
-            <option>Ungdomsuddannelse</option>
-          </select>
-        </label>
-
-        <label>
-          <span>Fag</span>
-          <select id="filter-subject">
-            <option value="">Alle</option>
-            <option>Dansk</option>
-            <option>Matematik</option>
-            <option>Natur/teknologi</option>
-            <option>Fysik/kemi</option>
-            <option>Biologi</option>
-            <option>Historie</option>
-            <option>Billedkunst</option>
-            <option>Håndværk & design</option>
-            <option>Musik</option>
-            <option>Teknologiforståelse</option>
-            <option>Samfundsfag</option>
-            <option>Design</option>
-            <option>Entreprenørskab</option>
-          </select>
-        </label>
-
-        <label>
-          <span>Teknologi</span>
-          <select id="filter-technology">
-            <option value="">Alle</option>
-            <option>Low-tech</option>
-            <option>Papir-elektronik</option>
-            <option>Makey Makey</option>
-            <option>Scratch</option>
-            <option>E-textiles</option>
-            <option>3D-print</option>
-            <option>Tinkercad</option>
-            <option>Laserskærer</option>
-            <option>Vektordesign</option>
-            <option>Robotik</option>
-            <option>Micro:bit</option>
-            <option>LEGO Spike</option>
-            <option>Biomaking</option>
-            <option>CAD</option>
-            <option>CNC</option>
-            <option>Reparation</option>
-            <option>Elektronik</option>
-            <option>Tilgængelighed</option>
-          </select>
-        </label>
-
-        <label>
-          <span>Kategori</span>
-          <select id="filter-category">
-            <option value="">Alle</option>
-            <option>Elektronik & lys</option>
-            <option>Kodning & interaktion</option>
-            <option>Mekanik & konstruktion</option>
-            <option>Kunst & storytelling</option>
-            <option>Tekstil & wearables</option>
-            <option>Digital fabrikation</option>
-            <option>Repair & bæredygtighed</option>
-            <option>Inklusion & design for andre</option>
-            <option>Robotik & kodning</option>
-            <option>Materialeeksperimenter</option>
-            <option>Naturfag & fabrikation</option>
-          </select>
-        </label>
-
-        <label>
-          <span>Søg</span>
-          <input type="search" id="filter-search" placeholder="fx LED, historie, pap ..." />
-        </label>
-      </div>
-      <div class="filters-actions">
-        <button class="button small" id="clear-filters">Nulstil filtre</button>
-        <p id="result-count" aria-live="polite"></p>
-      </div>
-    </section>
-
-    <section id="projects-grid" class="cards three cards-listing"></section>
-  </main>
-
-  <footer class="site-footer">
-    <div class="container footer-row">
-      <p>Makerspace Inspiration – MVP</p>
-      <p>Tilpas projekter i <code>data/projects.json</code></p>
+  <section class="filter-card glass">
+    <div class="filter-grid" id="filter-grid">
+      <label><span>Søg</span><input id="search" type="search" placeholder="Søg i titler, sektioner og tags" /></label>
+      <label><span>Bind</span><select id="volume"><option value="">Alle</option></select></label>
+      <label><span>Sektion</span><select id="section"><option value="">Alle</option></select></label>
+      <label><span>Type</span><select id="type"><option value="">Alle</option></select></label>
+      <label><span>Tema</span><select id="theme"><option value="">Alle</option></select></label>
+      <label><span>Klassetrin</span><select id="grade"><option value="">Alle</option></select></label>
+      <label><span>Teknologi</span><select id="technology"><option value="">Alle</option></select></label>
     </div>
-  </footer>
+    <div class="filter-actions">
+      <button id="resetFilters" class="btn">Nulstil filtre</button>
+      <p id="resultCount"></p>
+    </div>
+  </section>
 
-  <script src="js/app.js"></script>
+  <section id="libraryGrid" class="library-grid"></section>
+</main>
+<script src="js/app.js"></script>
+<footer class="site-footer">
+  <div class="container footer-grid">
+    <div>
+      <strong>Makerspace Inspiration</strong>
+      <p>Professionel MVP til GitHub Pages, bygget som statisk site med filtrerbart bibliotek.</p>
+    </div>
+    <div>
+      <strong>Repo-klar struktur</strong>
+      <p>Inkluderer favicon, README, NOTICE, 404-side og .nojekyll.</p>
+    </div>
+    <div>
+      <strong>Kreditering</strong>
+      <p>Indholdet er parafraseret og struktureret ud fra <em>Meaningful Making</em>-serien.</p>
+    </div>
+  </div>
+</footer>
 </body>
 </html>

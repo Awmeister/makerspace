@@ -1,66 +1,88 @@
-# Makerspace Inspiration – hurtig MVP til GitHub Pages
+# Makerspace Inspiration
 
-Denne mappe indeholder en **hurtig, statisk MVP** til en inspirationsportal for lærere og undervisere.
+En professionelt formateret, statisk GitHub Pages-prototype til en dansk inspirationsportal for lærere og undervisere, bygget på baggrund af tre *Meaningful Making*-bind.
 
-## Hvad er med?
+## Hvad denne version indeholder
 
-- `index.html` – forside
-- `projekter.html` – filtrerbart projektbibliotek
-- `makerspace.html` – kort guide til opbygning af makerspace
-- `didaktik.html` – kort introduktion til makerdidaktik
-- `data/projects.json` – indholdsdata til projektkort
-- `css/styles.css` – styling
-- `js/app.js` – filtrering og rendering af projekter
+- **Professionelt, responsivt design** med tydelig navigation, hero-sektion, statistik og forbedret typografi
+- **Filtrerbart bibliotek** med **403 poster** på tværs af alle tre bind
+- **Makerspace-side** med hurtig opstartsguide
+- **Didaktik-side** med konstruktionisme, prompts, feedback og vurderingsramme
+- **Kilder-side** med kreditering og repo-noter
+- **Favicon, 404-side, .nojekyll og NOTICE.md** så projektet er mere “repo-klar” fra start
 
-## Sådan lægger du den på GitHub Pages
+## Struktur
 
-### Mulighed 1 – direkte i et repository
+```text
+.
+├── index.html
+├── projekter.html
+├── makerspace.html
+├── didaktik.html
+├── kilder.html
+├── 404.html
+├── .nojekyll
+├── .gitignore
+├── NOTICE.md
+├── assets/
+│   ├── favicon.svg
+│   └── logo.svg
+├── css/
+│   └── styles.css
+├── js/
+│   └── app.js
+└── data/
+    └── library.json
+```
+
+## Publicering på GitHub Pages
+
 1. Opret et nyt repository på GitHub.
-2. Upload alle filer fra denne mappe til roden af repoet.
+2. Upload alle filer i denne mappe til repoets rod.
 3. Gå til **Settings → Pages**.
 4. Under **Build and deployment** vælger du:
    - **Source:** `Deploy from a branch`
-   - **Branch:** `main` (eller `master`)
+   - **Branch:** `main`
    - **Folder:** `/root`
-5. Gem.
-6. Efter kort tid får du en live-URL fra GitHub Pages.
+5. Gem. GitHub genererer derefter den offentlige URL.
 
-### Mulighed 2 – som brugerside
-Hvis du vil bruge din brugerside, så navngiv repoet:
+> Hvis du vil bruge en brugerside, kan repoet navngives `brugernavn.github.io`.
 
-`brugernavn.github.io`
+## Indholdsmodel
 
-og læg filerne i repoets rod.
+Alt indhold til biblioteket ligger i `data/library.json`.
 
-## Tilpas indhold
-
-### Tilføj nye projekter
-Åbn `data/projects.json` og kopier et eksisterende objekt.
-
-Felter i hvert projekt:
+Hver post har felter som:
 - `title`
+- `volume`
+- `section`
+- `type`
+- `theme`
 - `grade`
-- `subject`
 - `technology`
-- `materials`
-- `duration`
-- `category`
-- `budget`
-- `makerspace`
+- `subjects`
 - `summary`
-- `goals`
-- `tags`
+- `source`
 
-### Ændr design
-- Farver og spacing ligger i `css/styles.css`
-- Tekster og struktur ligger i HTML-filerne
+Det gør det let at:
+- udvide biblioteket med flere poster
+- tilføje lokale noter eller materialelister
+- eksportere eller migrere indholdet til et senere CMS
 
-## Vigtigt om indhold og licens
-Denne MVP er lavet som en **parafraseret inspirationsportal** baseret på temaer, projekttyper og didaktiske spor fra *Meaningful Making*-bøgerne. Hvis du vil genbruge mere direkte indhold, billeder eller længere tekststykker, så dobbelttjek kreditering og licensvilkår.
+## Bemærkning om kildebrug og licens
 
-## Næste oplagte versioner
-- tilføj billeder eller ikoner
-- del projekter op i flere kategorisider
-- tilføj side for "Inklusion & equity"
-- tilføj søgning på fritekst tværs over hele sitet
-- tilføj eksport/download af projektskabeloner
+Dette site er opbygget som en **parafraseret katalog- og navigationsflade** ud fra de tre vedhæftede bøger. Mange poster er struktureret ud fra indholdsfortegnelser, projekttitler, snapshots og cases. Hvis du senere vil genbruge længere tekststykker, billeder eller mere direkte gengivelse af originaltekster, bør du:
+
+1. dobbelttjekke den konkrete licens,
+2. kreditere tydeligt,
+3. vurdere om din brug er i overensstemmelse med vilkårene.
+
+Læs også `NOTICE.md`.
+
+## Gode næste trin
+
+- Udbyg hver post med kort didaktisk note, materialer og tidsforbrug
+- Tilføj egne billeder eller ikoner
+- Opret undersider for fx **Inklusion**, **Assessment** eller **Digital fabrikation**
+- Tilføj eksportfunktion eller printvenlige visninger
+- Overvej senere migration til fx Astro, Eleventy eller Next.js, hvis du får brug for mere avanceret indholdsstyring

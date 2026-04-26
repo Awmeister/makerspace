@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" role="img" aria-label="Makerspace Inspiration logo">
+  <defs>
+    <linearGradient id="g" x1="0" x2="1" y1="0" y2="1">
+      <stop offset="0%" stop-color="#4f46e5"/>
+      <stop offset="100%" stop-color="#06b6d4"/>
+    </linearGradient>
+  </defs>
+  <rect rx="28" width="128" height="128" fill="#0f172a"/>
+  <path d="M24 92V36h16l24 31 24-31h16v56H88V60L64 89 40 60v32H24z" fill="url(#g)"/>
+</svg>

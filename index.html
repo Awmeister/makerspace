@@ -1,104 +1,117 @@
 <!DOCTYPE html>
 <html lang="da">
 <head>
+
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Makerspace Inspiration – MVP</title>
+  <meta name="theme-color" content="#0f172a" />
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml" />
   <link rel="stylesheet" href="css/styles.css" />
+
+  <title>Makerspace Inspiration – professionel MVP</title>
+  <meta name="description" content="Filtrerbar inspirationsportal for lærere og undervisere med cases, makerspace-guide og makerdidaktik." />
 </head>
 <body>
-  <header class="site-header">
-    <div class="container nav">
-      <a class="logo" href="index.html">Makerspace Inspiration</a>
-      <nav>
-        <a href="projekter.html">Projekter</a>
-        <a href="makerspace.html">Makerspace</a>
-        <a href="didaktik.html">Didaktik</a>
-      </nav>
-    </div>
-  </header>
-
-  <main>
-    <section class="hero">
-      <div class="container hero-grid">
-        <div>
-          <span class="eyebrow">Hurtig MVP til GitHub Pages</span>
-          <h1>Inspiration til lærere, undervisere og makerspaces</h1>
-          <p class="lead">En enkel portal med filtrerbare undervisningsidéer, inspiration til opbygning af makerspaces og en kort introduktion til makerdidaktik.</p>
-          <div class="hero-actions">
-            <a class="button primary" href="projekter.html">Find projekter</a>
-            <a class="button" href="makerspace.html">Opbyg makerspace</a>
-          </div>
-        </div>
-        <div class="hero-card">
-          <h2>Start her</h2>
-          <ul>
-            <li>Find idéer efter klassetrin, fag og teknologi</li>
-            <li>Kom i gang med et low-budget makerspace</li>
-            <li>Arbejd med feedback, dokumentation og elevagency</li>
-          </ul>
+<header class="site-header">
+  <div class="container nav-shell">
+    <a class="brand" href="index.html">
+      <img src="assets/logo.svg" alt="Makerspace Inspiration logo" class="brand-mark" />
+      <span>
+        <strong>Makerspace Inspiration</strong>
+        <small>GitHub Pages edition</small>
+      </span>
+    </a>
+    <nav class="top-nav">
+      <a href="index.html">Forside</a>
+      <a href="projekter.html">Bibliotek</a>
+      <a href="makerspace.html">Makerspace</a>
+      <a href="didaktik.html">Didaktik</a>
+      <a href="kilder.html">Kilder</a>
+    </nav>
+  </div>
+</header>
+<main>
+  <section class="hero-pro">
+    <div class="container hero-grid-pro">
+      <div class="hero-copy">
+        <span class="eyebrow">Klar til GitHub Pages</span>
+        <h1>Et professionelt udgangspunkt for en dansk makerspace-portal</h1>
+        <p class="lead">Denne version samler et stort casebibliotek på tværs af alle tre <em>Meaningful Making</em>-bind, kombineret med makerspace-opbygning, didaktik og en repo-struktur, der er klar til publicering.</p>
+        <div class="cta-row">
+          <a class="btn btn-primary" href="projekter.html">Åbn casebiblioteket</a>
+          <a class="btn" href="makerspace.html">Se makerspace-guiden</a>
         </div>
       </div>
-    </section>
-
-    <section class="container section">
-      <div class="section-heading">
-        <h2>Tre hurtige indgange</h2>
-        <p>Portalen er bygget, så du hurtigt kan komme fra idé til handling.</p>
-      </div>
-      <div class="cards three">
-        <article class="card">
-          <h3>Undervisningsidéer</h3>
-          <p>Filtrér projekter efter klassetrin, fag, materialer, teknologi og tidsforbrug.</p>
-          <a class="text-link" href="projekter.html">Gå til projektbibliotek →</a>
-        </article>
-        <article class="card">
-          <h3>Opbyg makerspace</h3>
-          <p>Få en enkel guide til zoner, materialer, værktøjer, kultur og sikker opstart.</p>
-          <a class="text-link" href="makerspace.html">Se makerspace-guide →</a>
-        </article>
-        <article class="card">
-          <h3>Didaktik og vurdering</h3>
-          <p>Læs om konstruktionisme, prompts, designreviews, peer feedback og portfolio.</p>
-          <a class="text-link" href="didaktik.html">Se didaktik →</a>
-        </article>
-      </div>
-    </section>
-
-    <section class="container section split">
-      <div>
-        <h2>Hvad denne MVP kan</h2>
+      <aside class="hero-panel glass">
+        <h2>Hvad du får nu</h2>
         <ul class="checklist">
-          <li>Virker som statisk hjemmeside på GitHub Pages</li>
-          <li>Er nem at udvide med flere projekter</li>
-          <li>Bruger en enkel JSON-fil som indholdsbase</li>
-          <li>Er lavet til hurtig publicering fremfor perfekt kompleksitet</li>
+          <li>403 strukturerede poster fra 3 bind</li>
+          <li>Professionelt design og tydelig navigation</li>
+          <li>Favicon, kilde-/licensside og forbedret README</li>
+          <li>Statisk struktur, der er let at udvide</li>
         </ul>
-      </div>
-      <div class="panel">
-        <h3>Foreslået næste trin</h3>
-        <ol>
-          <li>Tilføj flere projekter i <code>data/projects.json</code></li>
-          <li>Skift tekster, farver og logo</li>
-          <li>Tilføj egne billeder eller ikoner</li>
-          <li>Udvid med flere sider eller emner</li>
-        </ol>
-      </div>
-    </section>
-
-    <section class="container section">
-      <div class="section-heading">
-        <h2>Kreditering og licens</h2>
-        <p>Denne MVP er en parafraseret inspirationsportal baseret på idéer, temaer og projekttyper fra <em>Meaningful Making</em>-bøgerne. Tjek altid originale kilder, kreditering og licensvilkår, før du genbruger indhold mere direkte.</p>
-      </div>
-    </section>
-  </main>
-
-  <footer class="site-footer">
-    <div class="container footer-row">
-      <p>Makerspace Inspiration – MVP</p>
-      <p>Bygget som statisk prototype til GitHub Pages</p>
+      </aside>
     </div>
-  </footer>
+  </section>
+
+  <section class="container stats-strip">
+    <article><strong>403</strong><span>poster i biblioteket</span></article>
+    <article><strong>156</strong><span>fra bind 1</span></article>
+    <article><strong>129</strong><span>fra bind 2</span></article>
+    <article><strong>118</strong><span>fra bind 3</span></article>
+  </section>
+
+  <section class="container section-grid">
+    <article class="card premium">
+      <h2>1. Brug biblioteket som inspirationsmotor</h2>
+      <p>Filtrér på bind, sektion, type, tema, klassetrin og teknologier. Brug posterne som hurtige indgange til undervisning, forløbsdesign og kompetenceudvikling.</p>
+      <a class="text-link" href="projekter.html">Gå til bibliotek →</a>
+    </article>
+    <article class="card premium">
+      <h2>2. Start simpelt med makerspace-opbygning</h2>
+      <p>Få en kort, realistisk guide til opstart, zoner, materialer, progression og kultur — også hvis du starter med få midler.</p>
+      <a class="text-link" href="makerspace.html">Læs guiden →</a>
+    </article>
+    <article class="card premium">
+      <h2>3. Arbejd bevidst med didaktik</h2>
+      <p>Samling af centrale greb: konstruktionisme, prompts, dokumentation, peer feedback og vurdering af proces såvel som produkt.</p>
+      <a class="text-link" href="didaktik.html">Se didaktik →</a>
+    </article>
+  </section>
+
+  <section class="container showcase-grid">
+    <div class="showcase-copy">
+      <span class="eyebrow">Udvalgte temaer</span>
+      <h2>Fra low-tech til digital fabrikation — og fra inklusion til kultur</h2>
+      <p>Biblioteket dækker både makerpædagogik, repair, vurdering, tekstil, kredsløb, 3D-print, robotik, kulturprojekter, AI og community-orienterede cases.</p>
+    </div>
+    <div class="chips-panel">
+      <span class="chip">Elektronik & lys</span>
+      <span class="chip">Digital fabrikation</span>
+      <span class="chip">Repair & bæredygtighed</span>
+      <span class="chip">Kultur & fortælling</span>
+      <span class="chip">Kodning & robotik</span>
+      <span class="chip">Inklusion & equity</span>
+      <span class="chip">Vurdering & dokumentation</span>
+      <span class="chip">Mekanik & konstruktion</span>
+    </div>
+  </section>
+</main>
+<footer class="site-footer">
+  <div class="container footer-grid">
+    <div>
+      <strong>Makerspace Inspiration</strong>
+      <p>Professionel MVP til GitHub Pages, bygget som statisk site med filtrerbart bibliotek.</p>
+    </div>
+    <div>
+      <strong>Repo-klar struktur</strong>
+      <p>Inkluderer favicon, README, NOTICE, 404-side og .nojekyll.</p>
+    </div>
+    <div>
+      <strong>Kreditering</strong>
+      <p>Indholdet er parafraseret og struktureret ud fra <em>Meaningful Making</em>-serien.</p>
+    </div>
+  </div>
+</footer>
 </body>
 </html>
