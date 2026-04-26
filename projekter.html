@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="da">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Projekter – Makerspace Inspiration</title>
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container nav">
+      <a class="logo" href="index.html">Makerspace Inspiration</a>
+      <nav>
+        <a href="projekter.html" class="active">Projekter</a>
+        <a href="makerspace.html">Makerspace</a>
+        <a href="didaktik.html">Didaktik</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container section">
+    <div class="section-heading">
+      <h1>Projektbibliotek</h1>
+      <p>Vælg filtre for at finde hurtig inspiration til undervisning og makerspace-aktiviteter.</p>
+    </div>
+
+    <section class="filters-panel">
+      <div class="filters-grid">
+        <label>
+          <span>Klassetrin</span>
+          <select id="filter-grade">
+            <option value="">Alle</option>
+            <option>Indskoling</option>
+            <option>Mellemtrin</option>
+            <option>Udskoling</option>
+            <option>Ungdomsuddannelse</option>
+          </select>
+        </label>
+
+        <label>
+          <span>Fag</span>
+          <select id="filter-subject">
+            <option value="">Alle</option>
+            <option>Dansk</option>
+            <option>Matematik</option>
+            <option>Natur/teknologi</option>
+            <option>Fysik/kemi</option>
+            <option>Biologi</option>
+            <option>Historie</option>
+            <option>Billedkunst</option>
+            <option>Håndværk & design</option>
+            <option>Musik</option>
+            <option>Teknologiforståelse</option>
+            <option>Samfundsfag</option>
+            <option>Design</option>
+            <option>Entreprenørskab</option>
+          </select>
+        </label>
+
+        <label>
+          <span>Teknologi</span>
+          <select id="filter-technology">
+            <option value="">Alle</option>
+            <option>Low-tech</option>
+            <option>Papir-elektronik</option>
+            <option>Makey Makey</option>
+            <option>Scratch</option>
+            <option>E-textiles</option>
+            <option>3D-print</option>
+            <option>Tinkercad</option>
+            <option>Laserskærer</option>
+            <option>Vektordesign</option>
+            <option>Robotik</option>
+            <option>Micro:bit</option>
+            <option>LEGO Spike</option>
+            <option>Biomaking</option>
+            <option>CAD</option>
+            <option>CNC</option>
+            <option>Reparation</option>
+            <option>Elektronik</option>
+            <option>Tilgængelighed</option>
+          </select>
+        </label>
+
+        <label>
+          <span>Kategori</span>
+          <select id="filter-category">
+            <option value="">Alle</option>
+            <option>Elektronik & lys</option>
+            <option>Kodning & interaktion</option>
+            <option>Mekanik & konstruktion</option>
+            <option>Kunst & storytelling</option>
+            <option>Tekstil & wearables</option>
+            <option>Digital fabrikation</option>
+            <option>Repair & bæredygtighed</option>
+            <option>Inklusion & design for andre</option>
+            <option>Robotik & kodning</option>
+            <option>Materialeeksperimenter</option>
+            <option>Naturfag & fabrikation</option>
+          </select>
+        </label>
+
+        <label>
+          <span>Søg</span>
+          <input type="search" id="filter-search" placeholder="fx LED, historie, pap ..." />
+        </label>
+      </div>
+      <div class="filters-actions">
+        <button class="button small" id="clear-filters">Nulstil filtre</button>
+        <p id="result-count" aria-live="polite"></p>
+      </div>
+    </section>
+
+    <section id="projects-grid" class="cards three cards-listing"></section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-row">
+      <p>Makerspace Inspiration – MVP</p>
+      <p>Tilpas projekter i <code>data/projects.json</code></p>
+    </div>
+  </footer>
+
+  <script src="js/app.js"></script>
+</body>
+</html>
